@@ -1,36 +1,37 @@
-### Hi there 👋
+## Hi there, I'm Sile Zhou 👋
 
-<!--
-**PokIsemaine/PokIsemaine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.E. Student in Computer Science @ **Northeastern University (CN)** (2024 – Present)  
+B.E. in Software Engineering @ **Northeast Forestry University** (2020 – 2024)
 
-Here are some ideas to get you started:
+- 🔭 **Focus**: Data × AI Infra (Distributed Systems, Serverless Query Processing, ML/Data Infrastructure)
+- 🌱 **Open to**: Remote / Online Internships
+- 📫 **Contact**: [zhousile@foxmail.com](mailto:zhousile@foxmail.com) · [Blog](https://github.com/PokIsemaine/blog)
 
--->
+---
 
-👋 Hi, I’m Sile Zhou
+### 💼 Experience
 
-:school: B.E. student NEFU-SE 09/2020-06/2024 => M.E. student NEU(CN)-CS 09/2024-??/????
+| Company | Role | Period | Location |
+| :--- | :--- | :--- | :--- |
+| **Bilibili** | AI Infra (Data Infra) Intern | 05/2026 – 09/2026 | Shanghai |
+| **ByteDance** | Quality Assurance Intern | 06/2023 – 08/2023 | Beijing |
 
-👀 I’m interested in Data X AI [Infra]
+### 🌟 Open Source
 
-🌱 I'm looking for a online/remote internship
+- **Apache Kvrocks** — Committer & OSPP 2024 Student (`06/2024 – 10/2024`, Remote)
+- **Casbin** — Member & OSPP 2023 Student (`01/2023 – 10/2023`, Remote)
 
-📫 How to reach me email: zhousile@foxmail.com
+---
 
+### 🛠️ Tech Stack & Interests
 
-**Internships in software development:**
+`C++` · `Rust` · `Python` · `Go` · `Linux` · `Kubernetes` · `Apache DataFusion` · `Ray`
 
-Bilibili | AI Infra (Data Infra) Intern | 05/2026 - 09/2026, Shanghai
+---
 
-Bytedance | Quality Assurance Intern | 06/2023 - 08/2023，Beijing
+### 📊 GitHub Stats
 
-Casbin    | OSPP 2023 Student & Member | 01/2023 - 10/2023，Online
-
-kvrocks   | OSPP 2024 Student & Commiter | 06/2024 - 10/2024，Online
-
-PokIsemaine's GitHub stats
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PokIsemaine&theme=github)
-<p>
-  <img src="https://api.vaunt.dev/v1/github/entities/PokIsemaine/achievements?format=svg&limit=3" width="350" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PokIsemaine&theme=github" height="150" />
+  <img src="https://api.vaunt.dev/v1/github/entities/PokIsemaine/achievements?format=svg&limit=3" height="150" />
 </p>
