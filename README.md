@@ -3,8 +3,7 @@
 M.E. Student in Computer Science @ **Northeastern University (CN)** (2024 – Present)  
 B.E. in Software Engineering @ **Northeast Forestry University** (2020 – 2024)
 
-- 🔭 **Focus**: Data × AI Infra (Distributed Systems, Serverless Query Processing, ML/Data Infrastructure)
-- 🌱 **Open to**: Remote / Online Internships
+- 🔭 **Focus**: Data × AI Infra
 - 📫 **Contact**: [zhousile@foxmail.com](mailto:zhousile@foxmail.com) · [Blog](https://github.com/PokIsemaine/blog)
 
 ---
